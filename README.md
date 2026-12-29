@@ -35,7 +35,8 @@ Scala.js（Scala 3 + Laminar）配合 Vite 的前端脚手架，使用 daisyUI�
 
 ```bash
 npm install
-npm run dev        # 启动 Vite 开发服务器
+# 启动 Vite 开发服务器
+npm run dev
 ```
 
 另开一个终端持续编译 Scala.js 产物：
