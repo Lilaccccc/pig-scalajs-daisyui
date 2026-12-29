@@ -24,8 +24,8 @@ dist-ssr
 *.sw?
 
 .bsp/
-sbt-2.0.9.zip
-sbt-2.0.9/
+sbt-*.zip
+sbt-*/
 target/
 project/project/
 project/target/
