@@ -1,2 +1,2 @@
 @echo off
-".\sbt-2.0.9\sbt\bin\sbt.bat" %*
+".\sbt-2.1.4\sbt\bin\sbt.bat" %*
